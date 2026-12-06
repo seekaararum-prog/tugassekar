@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="header-container">
+            <div class="brand"><h1>XI TKJ</h1></div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="skill.html">Skill</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="certificate.html">Certificate</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="content-container">
+        <section id="contact" class="contact-section">
+            <h3 class="section-title">Saling Berkenalan</h3>
+            <form class="contact-form">
+                <div class="form-row">
+                    <label for="name">Nama</label>
+                    <input type="text" id="name" name="name">
+                </div>
+
+                <div class="form-row">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email">
+                </div>
+
+                <div class="form-row">
+                    <span class="label">Jenis Kelamin</span>
+                    <div class="options">
+                        <input type="radio" id="male" name="gender" value="male">
+                        <label for="male" style="margin-right: 15px;">Laki-laki</label>
+                        <input type="radio" id="female" name="gender" value="female">
+                        <label for="female">Perempuan</label>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <label for="lahir">Tempat Lahir</label>
+                    <select id="lahir" name="lahir">
+                        <option value="">Pilih</option>
+                        <option value="blitar">Blitar</option>
+                        <option value="malang">Malang</option>
+                        <option value="surabaya">Surabaya</option>
+                        <option value="jakarta">Jakarta</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <span class="label">Ciri khas</span>
+                    <div class="options">
+                        <input type="checkbox" id="friendly" name="criteria" value="friendly">
+                        <label for="friendly" style="margin-right: 15px;">Ramah</label>
+                        <input type="checkbox" id="cute" name="criteria" value="cute">
+                        <label for="cute">Cakep</label>
+                    </div>
+                </div>
+
+                <div class="form-row message-row">
+                    <label for="message">Pesan</label>
+                    <textarea id="message" name="message" rows="4" cols="50"></textarea>
+                </div>
+
+                <div class="form-buttons">
+                    <input type="submit" value="Continue" class="btn-submit">
+                    <input type="reset" value="Reset" class="btn-reset">
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <nav class="footer-nav">
+                <a href="https://instagram.com">instagram</a>
+                <a href="https://maps.google.com">maps.google</a>
+                <a href="https://s.id/seekarrarum">CV</a>
+                <a href="https://linkedin.com">linkedin</a>
+                <a href="https://gmail.com">gmail</a>
+            </nav>
+        </div>
+        <div class="footer-copyright">
+            &copy; 2026 Sekar Arum. All rights reserved.
+        </div>
+    </footer>
+</body>
+</html>
